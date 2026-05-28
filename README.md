@@ -1,6 +1,6 @@
 # Data Jobs Dashboard with Power BI
 
-![Main Dashboard](/images/main.gif)
+![Main Dashboard](/images/main_page.gif)
 
 ## Introduction
 
@@ -31,13 +31,13 @@ This project explored key Power BI features. Here's what we accomplished:
 
 ### Main Page: High-Level Market View
 
-![Main Page](/images/page1.gif)
+![Main Page](/images/page_1.gif)
 
 This is the main page of the dashboard project. It showcases key metrics for specific data job titles and the overall dataset by implementing KPIs, trend lines, scatter plots, bar charts, and matrix/tables. The median was used to exclude outliers and give users a better overview of the data job market.
 
 ### Drill Through Page: Specific Job Title Drill Through
 
-![Drill Through Page](/images/page2.1.gif)
+![Drill Through Page](/images/page_2.gif)
 
 This page deep dives into a selected job title. From the Main Page, users can drill through to this page for further analysis of that specific job. This page includes yearly and hourly salary ranges, geolocation with job count, work-from-home availability, whether a degree is mentioned in job postings, health insurance, top hiring platforms, and work schedule.
 
